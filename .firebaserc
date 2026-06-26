@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "ict-hrms",
+    "uat": "ict-hrms",
+    "prod": "ict-hrms"
+  },
+  "targets": {
+    "ict-hrms": {
+      "hosting": {
+        "prod": ["ict-hrms"],
+        "uat": ["ict-hrms-uat"]
+      }
+    }
+  }
+}
